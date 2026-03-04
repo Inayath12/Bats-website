@@ -694,27 +694,27 @@ const videos = [
   {
     id: 1,
     name: "Hard Pressing",
-    video: "/videos/hard-pressing.MP4",
+    video: "/videos/Hard_Pressing.mp4",
   },
   {
     id: 2,
-    name: "Expert's Trust",
-    video: "/videos/trusted-by-professional.MP4",
+    name: "Gill's Class",
+    video: "/videos/Gill.mp4",
   },
   {
     id: 3,
-    name: "Sixer",
-    video: "/videos/Six.MP4",
+    name: "Top Grade Bats",
+    video: "/videos/A_Grade_English_Willow.mp4",
   },
   {
     id: 4,
-    name: "Rocket Ping",
-    video: "/videos/rocket-ping.MP4",
+    name: "Ready To Play",
+    video: "/videos/Ready_To_Play.mp4",
   },
   {
     id: 5,
-    name: "Trusted by professional",
-    video: "/videos/trusted-by-professional-2.MP4",
+    name: "Elite",
+    video: "/videos/MRF.mp4",
   },
 ];
 

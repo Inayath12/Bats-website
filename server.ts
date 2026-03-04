@@ -3662,8 +3662,8 @@ async function startServer() {
     const { username, password } = req.body;
 
     // ✏️  Change these credentials for the client
-    const adminUser = "aabidcf15";
-    const adminPass = "cricfacebusiness@15";
+    const adminUser = "admin";
+    const adminPass = "password123";
 
     if (username === adminUser && password === adminPass) {
       const token = jwt.sign(
